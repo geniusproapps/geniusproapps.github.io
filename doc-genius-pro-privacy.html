@@ -15,25 +15,58 @@
 <p>In effect from 22 December 2026.</p>
 <p>Doc Genius Pro is a document scanner for Android, made by Sabarinathan. Your scans stay on your phone. If you sign in with Google, a copy is also kept in your own Google Drive. The developer has no server and does not receive your documents.</p>
 
-<h2>What stays on your phone</h2>
-<p>These are stored inside the app on your phone: your scanned pages, document names, folders, tags, the text read from pages, your signature picture if you add one, and your settings. Text is read on the phone itself.</p>
-<p>The camera is used only to scan. The app has no advertising, analytics or trackers.</p>
-
-<h2>Google user data</h2>
-<p>Signing in with Google is optional. If you sign in, the app uses the following.</p>
+<h2>Data the app collects and stores on your phone</h2>
+<p>The app creates or saves the following on your phone so that it can work as a scanner:</p>
 <ul>
-<li><strong>Your Google account address.</strong> It is stored on your phone to show which account is connected and to sync with it.</li>
-<li><strong>Its own app folder in your Google Drive</strong> (the permission named <code>drive.appdata</code>). The app saves your scanned pages and the details of your documents there, such as names, folders, tags and text. It reads them back so that your phones show the same documents. It can also store your phone&rsquo;s model name in the name of a copy, when two phones changed the same document.</li>
+<li>photos of the pages you scan, and pictures or PDF files you import</li>
+<li>document names, folders, tags, favourites and dates</li>
+<li>the text read from your pages, which is read on the phone itself</li>
+<li>your edits, such as crop, filter, notes and signature picture</li>
+<li>your settings and, if you sign in, your Google account address</li>
 </ul>
-<p>The app cannot see any other file in your Drive. It never sees your Google password. Android manages the sign-in and gives the app a temporary key.</p>
+<p>The app does not collect your location, contacts list, phone number, messages, browsing activity or advertising ID. It has no advertising, analytics or trackers.</p>
 
-<h2>How Google user data is used and shared</h2>
-<p>It is used only to sync your documents between your own phones. It is not sold, not used for advertising, not used to train AI models, and not shared with the developer or anyone else. No person reads it.</p>
-<p>The data travels directly between your phone and Google over an encrypted connection. Google stores it under <a href="https://policies.google.com/privacy">Google&rsquo;s own privacy policy</a>.</p>
-<p>Doc Genius Pro&rsquo;s use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Phone permissions</h2>
+<ul>
+<li><strong>Camera:</strong> to scan pages, cards and codes. It is used only while the scan screen is open.</li>
+<li><strong>Internet and network status:</strong> to sync with Google Drive after you sign in.</li>
+<li><strong>Run at startup:</strong> to continue syncing after the phone restarts.</li>
+<li><strong>Vibration:</strong> to tell you that a page is scanned.</li>
+</ul>
+
+<h2>Google user data the app accesses</h2>
+<p>Signing in with Google is optional. The app accesses no Google user data unless you sign in. If you do, it accesses only the following:</p>
+<ul>
+<li><strong>Your Google account address.</strong> It is kept on your phone to show which account is connected and to sync with that account.</li>
+<li><strong>The app&rsquo;s own private folder in your Google Drive</strong>, through the permission <code>https://www.googleapis.com/auth/drive.appdata</code>. The app can see, create and delete only the files it put in that folder.</li>
+</ul>
+<p>The app cannot see any other file in your Drive, or your Gmail, contacts, calendar or photos. It never sees your Google password. Android manages the sign-in and gives the app a temporary access key.</p>
+
+<h2>How the app uses Google user data</h2>
+<p>Google user data is used for one purpose: to keep the same documents on each of your own phones. To do this, the app:</p>
+<ul>
+<li>saves your scanned pages to its private Drive folder, with document names, folders, tags, dates, edits and the text read from pages</li>
+<li>reads those files back on your other phones and shows the documents there</li>
+<li>updates or removes those files when you change or delete a document</li>
+<li>may add your phone&rsquo;s model name to a document&rsquo;s name, when two phones changed the same document and both versions are kept</li>
+</ul>
+<p>Google user data is not used for advertising, for building profiles, for credit decisions, or to develop or train artificial intelligence models.</p>
+
+<h2>How Google user data is shared</h2>
+<p>The app does not sell, transfer or disclose Google user data to anyone. The developer has no server, does not receive the data and cannot read it. The data moves only between your phones and your own Google account. Google stores it under <a href="https://policies.google.com/privacy">Google&rsquo;s privacy policy</a>.</p>
+<p>Doc Genius Pro&rsquo;s use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>How data is protected</h2>
+<ul>
+<li>Documents are kept in the app&rsquo;s private storage, which Android keeps apart from other apps.</li>
+<li>Everything sent to or from Google Drive travels over an encrypted (HTTPS) connection.</li>
+<li>In Google Drive, the files are protected by your own Google account.</li>
+<li>The app does not save your Google password or access keys in its own storage.</li>
+</ul>
+<p>Anyone who can unlock your phone or enter your Google account may be able to see your documents, so keep both secure.</p>
 
 <h2>When you share a document</h2>
-<p>If you use Share, Print or Save to phone, the file goes to the app, printer or folder you pick. From then on, that app&rsquo;s own rules apply.</p>
+<p>If you use Share, Print or Save to phone, the file goes to the app, printer or folder you pick. From then on, that app&rsquo;s own rules apply. If you scan a business card and choose to add it, the details are passed to your phone&rsquo;s Contacts app, where you decide whether to save them.</p>
 
 <h2>How long data is kept, and how to delete it</h2>
 <ul>
